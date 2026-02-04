@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LEGIT CHEATS - Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap');
+
+    :root {
+      --accent-primary: #00ed7f;
+      --accent-secondary: #00ccff;
+      --bg-primary: #0a0a0a;
+      --text-primary: #fff;
+      --text-secondary: #bbb;
+      --font-primary: 'Roboto', 'Segoe UI', Arial, sans-serif;
+      --font-headings: 'Orbitron', 'Roboto', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: var(--font-primary);
+      cursor: crosshair;
+    }
+
+    button, a, input[type="submit"], .button, select {
+      cursor: crosshair;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--bg-primary), #001a1a);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(circle at 50% 50%, rgba(0, 255, 136, 0.1) 0%, transparent 50%),
+        repeating-linear-gradient(135deg, rgba(0, 255, 136, 0.03) 0px, rgba(0, 255, 136, 0.03) 1px, transparent 1px, transparent 40px),
+        repeating-linear-gradient(45deg, rgba(0, 255, 136, 0.03) 0px, rgba(0, 255, 136, 0.03) 1px, transparent 1px, transparent 40px);
+      z-index: 0;
+    }
+
+    .login-container {
+      background: rgba(17, 17, 17, 0.8);
+      backdrop-filter: blur(10px);
+      padding: 40px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 400px;
+      position: relative;
+      z-index: 1;
+      border: 1px solid rgba(0, 255, 136, 0.1);
+      box-shadow: 0 0 40px rgba(0, 255, 136, 0.1);
+      animation: containerAppear 0.6s ease-out;
+    }
+
+    @keyframes containerAppear {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .login-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .login-header h1 {
+      font-family: var(--font-headings);
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+      background-clip: text;                    /* Standard property added */
+      -webkit-background-clip: text;          /* Vendor prefixed property */
+      -webkit-text-fill-color: transparent;  /* Required for text clipping */
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .login-header p {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+    }
+
+    .form-group {
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 15px;
+      background: rgba(0, 255, 136, 0.05);
+      border: 2px solid rgba(0, 255, 136, 0.1);
+      border-radius: 10px;
+      color: var(--text-primary);
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      outline: none;
+    }
+
+    .form-group input:focus {
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
+      background: rgba(0, 255, 136, 0.1);
+    }
+
+    .form-group label {
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-secondary);
+      transition: all 0.3s ease;
+      pointer-events: none;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .form-group input:focus + label,
+    .form-group input:not(:placeholder-shown) + label {
+      top: 0;
+      left: 10px;
+      font-size: 0.8rem;
+      background: rgba(17, 17, 17, 0.9);
+      padding: 0 5px;
+      color: var(--accent-primary);
+    }
+
+    .login-button {
+      width: 100%;
+      padding: 15px;
+      background: linear-gradient(45deg, var(--accent-primary), var(--accent-secondary));
+      border: none;
+      border-radius: 10px;
+      color: var(--bg-primary);
+      font-family: var(--font-headings);
+      font-size: 1.1rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .login-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
+    }
+
+    .login-button:active {
+      transform: translateY(1px);
+    }
+
+    .login-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.2),
+        transparent
+      );
+      transition: 0.5s;
+    }
+
+    .login-button:hover::before {
+      left: 100%;
+    }
+
+    .forgot-password {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .forgot-password a {
+      color: var(--accent-primary);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+    }
+
+    .forgot-password a:hover {
+      color: var(--accent-secondary);
+      text-shadow: 0 0 10px var(--accent-primary);
+    }
+
+    #loadingOverlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.9);
+      z-index: 9998;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      backdrop-filter: blur(5px);
+    }
+
+    .loader-ring {
+      width: 70px;
+      height: 70px;
+      border: 5px solid rgba(0, 255, 136, 0.2);
+      border-top: 5px solid var(--accent-primary);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+    }
+
+    .loader-text {
+      margin-top: 20px;
+      font-size: 18px;
+      color: var(--accent-primary);
+      text-shadow: 0 0 10px var(--accent-primary);
+      font-weight: 600;
+      font-family: var(--font-headings);
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .notification {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 15px 25px;
+      border-radius: 10px;
+      font-weight: bold;
+      display: none;
+      z-index: 9999;
+      background: linear-gradient(45deg, var(--accent-primary), var(--accent-secondary));
+      color: var(--bg-primary);
+      box-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
+      font-family: var(--font-headings);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      animation: slideIn 0.3s ease forwards;
+    }
+
+    .notification.error {
+      background: linear-gradient(45deg, #ff3366, #ff6b6b);
+      box-shadow: 0 0 30px rgba(255, 51, 102, 0.3);
+    }
+
+    @keyframes slideIn {
+      from {
+        transform: translateX(100%);
+        opacity: 0;
+      }
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    #particles-js {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+
+    @media (max-width: 480px) {
+      .login-container {
+        padding: 30px 20px;
+      }
+
+      .login-header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div id="particles-js"></div>
+
+<div id="loadingOverlay">
+  <div class="loader-ring"></div>
+  <div class="loader-text">Verifying...</div>
+</div>
+
+<div class="login-container">
+  <div class="login-header">
+      <h1>LEGIT CHEATS</h1>
+    <p>Enter your credentials to continue</p>
+  </div>
+  <form method="POST" action="/" onsubmit="showLoading()">
+    <div class="form-group">
+      <input type="text" id="username" name="username" placeholder=" " required autocomplete="off">
+      <label for="username">Username</label>
+    </div>
+    <div class="form-group">
+      <input type="password" id="password" name="password" placeholder=" " required>
+      <label for="password">Password</label>
+    </div>
+    <button type="submit" class="login-button">Login</button>
+    <div class="forgot-password">
+      <a href="#">Forgot Password?</a>
+    </div>
+  </form>
+</div>
+
+<div class="notification" id="notificationBox"></div>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script>
+  particlesJS('particles-js', {
+    particles: {
+      number: {
+        value: 30,
+        density: {
+          enable: true,
+          value_area: 800
+        }
+      },
+      color: {
+        value: '#00ff88'
+      },
+      shape: {
+        type: 'circle'
+      },
+      opacity: {
+        value: 0.3,
+        random: true,
+        anim: {
+          enable: true,
+          speed: 1,
+          opacity_min: 0.1,
+          sync: false
+        }
+      },
+      size: {
+        value: 3,
+        random: true,
+        anim: {
+          enable: true,
+          speed: 2,
+          size_min: 1,
+          sync: false
+        }
+      },
+      line_linked: {
+        enable: true,
+        distance: 150,
+        color: '#00ff88',
+        opacity: 0.1,
+        width: 1
+      },
+      move: {
+        enable: true,
+        speed: 1,
+        direction: 'none',
+        random: true,
+        straight: false,
+        out_mode: 'out',
+        bounce: false,
+        attract: {
+          enable: true,
+          rotateX: 600,
+          rotateY: 1200
+        }
+      }
+    },
+    interactivity: {
+      detect_on: 'canvas',
+      events: {
+        onhover: {
+          enable: true,
+          mode: 'grab'
+        },
+        onclick: {
+          enable: true,
+          mode: 'push'
+        },
+        resize: true
+      },
+      modes: {
+        grab: {
+          distance: 140,
+          line_linked: {
+            opacity: 0.2
+          }
+        },
+        push: {
+          particles_nb: 2
+        }
+      }
+    },
+    retina_detect: true
+  });
+
+  function showLoading() {
+    document.getElementById("loadingOverlay").style.display = "flex";
+  }
+
+  function showNotification(message, isError = false) {
+    const notification = document.getElementById("notificationBox");
+    notification.textContent = message;
+    notification.className = "notification" + (isError ? " error" : "");
+    notification.style.display = "block";
+    
+    setTimeout(() => {
+      notification.style.display = "none";
+    }, 3000);
+  }
+</script>
+
+</body>
+</html>
